@@ -15,7 +15,7 @@ Each script in `experiments/` reproduces one figure of the paper *Ensemble Kalma
 Library code is in `eko/`:
 
 - `linear_problem.py`: the linear transport problem.
-- `algorithms.py`: EKI, EKO, Reset EKO and DEKI.
+- `algorithms.py`: EKI, EKO, Reset EKO, unprojected EKO and DEKI.
 - `darcy.py`: the Darcy problem, with EKI and EKO for it.
 - `utils.py`: rate fit, parallel map and plotting helpers.
 
