@@ -1,0 +1,25 @@
+nohup: ignoring input
+== fig1_eko_vs_eki  (23:35)
+h=12.9  sigma^2=0.09  R=0.00243  lam=7.2  predicted rate=8.516e-05
+saved /home/s2133976/CodeWork/EKO/EKO_publication/figures/fig1/error_observation_space_EKO.pdf
+saved /home/s2133976/CodeWork/EKO/EKO_publication/figures/fig1/Covariance_trace.pdf
+== fig6_eko_vs_deki  (23:36)
+saved /home/s2133976/CodeWork/EKO/EKO_publication/figures/fig6/error_observation_space_EKO_DEKI.pdf
+saved /home/s2133976/CodeWork/EKO/EKO_publication/figures/fig6/Effective_rank_EKO_DEKI.pdf
+== fig2_rate_vs_h_sigma  (23:36)
+saved /home/s2133976/CodeWork/EKO/EKO_publication/figures/fig2/rates_vs_sigma2h.pdf
+saved /home/s2133976/CodeWork/EKO/EKO_publication/figures/fig2/rates_vs_h_per_sigma.pdf
+== fig5_deki_sweep  (23:38)
+saved /home/s2133976/CodeWork/EKO/EKO_publication/figures/fig5/DEKI_rate_sweep.pdf
+== fig7_8_darcy  (23:42)
+d = 254, lam = 196.8, l_opt = 4160
+saved /home/s2133976/CodeWork/EKO/EKO_publication/figures/fig7_8/param_error.pdf
+saved /home/s2133976/CodeWork/EKO/EKO_publication/figures/fig7_8/obs_loss.pdf
+saved /home/s2133976/CodeWork/EKO/EKO_publication/figures/fig7_8/cov_trace.pdf
+saved /home/s2133976/CodeWork/EKO/EKO_publication/figures/fig7_8/field_reconstruction.pdf
+saved /home/s2133976/CodeWork/EKO/EKO_publication/figures/fig7_8/fields_2x3.pdf
+== fig3_rate_vs_R_sigma  (23:48)
+Traceback (most recent call last):
+  File "/home/s2133976/CodeWork/EKO/EKO_publication/experiments/fig3_rate_vs_R_sigma.py", line 6, in <module>
+    from eko.algorithms import eko, eko_reset, eko_unprojected
+ImportError: cannot import name 'eko_unprojected' from 'eko.algorithms' (/home/s2133976/CodeWork/EKO/EKO_publication/experiments/../eko/algorithms.py)
